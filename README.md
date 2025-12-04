@@ -1,6 +1,7 @@
+[![MasterHead](https://img.freepik.com/premium-photo/flat-3d-isometric-software-developer-programmer-coding-pc-computer_1029473-786316.jpg)
 <h1 align="center">Hi 👋, I'm Barwaako</h1>
 <h3 align="center">A passionate web developer from Somaliland</h3>
-<img align="right" alt="coding" width="400" src="https://sl.bing.net/bwCaDiGKrNQ"
+<img align="right" alt="coding" width="400" src="[https://sl.bing.net/bwCaDiGKrNQ"](https://img.freepik.com/premium-photo/flat-3d-isometric-software-developer-programmer-coding-pc-computer_1029473-786316.jpg)
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=barwaaqoapdinasir-al&label=Profile%20views&color=0e75b6&style=flat" alt="barwaaqoapdinasir-al" /> </p>
 
